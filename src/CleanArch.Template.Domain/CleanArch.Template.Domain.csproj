@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>CleanArch.Template.Domain</AssemblyName>
+    <RootNamespace>CleanArch.Template.Domain</RootNamespace>
+  </PropertyGroup>
+</Project>

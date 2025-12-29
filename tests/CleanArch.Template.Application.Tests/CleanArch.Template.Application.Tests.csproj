@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+    <AssemblyName>CleanArch.Template.Application.Tests</AssemblyName>
+    <RootNamespace>CleanArch.Template.Application.Tests</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\CleanArch.Template.Application\CleanArch.Template.Application.csproj" />
+    <ProjectReference Include="..\..\src\CleanArch.Template.Infrastructure\CleanArch.Template.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

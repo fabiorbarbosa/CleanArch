@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>CleanArch.Template.Application</AssemblyName>
+    <RootNamespace>CleanArch.Template.Application</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="CleanArch.Template.Application.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CleanArch.Template.Domain\CleanArch.Template.Domain.csproj" />
+  </ItemGroup>
+</Project>

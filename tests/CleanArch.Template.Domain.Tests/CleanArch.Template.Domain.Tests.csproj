@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+    <AssemblyName>CleanArch.Template.Domain.Tests</AssemblyName>
+    <RootNamespace>CleanArch.Template.Domain.Tests</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\CleanArch.Template.Domain\CleanArch.Template.Domain.csproj" />
+  </ItemGroup>
+</Project>

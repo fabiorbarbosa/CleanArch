@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>CleanArch.Template.Api.Tests</AssemblyName>
+    <RootNamespace>CleanArch.Template.Api.Tests</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\CleanArch.Template.Api\CleanArch.Template.Api.csproj" />
+    <ProjectReference Include="..\..\src\CleanArch.Template.Infrastructure\CleanArch.Template.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

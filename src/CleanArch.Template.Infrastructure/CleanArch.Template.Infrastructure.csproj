@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>CleanArch.Template.Infrastructure</AssemblyName>
+    <RootNamespace>CleanArch.Template.Infrastructure</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CleanArch.Template.Application\CleanArch.Template.Application.csproj" />
+    <ProjectReference Include="..\CleanArch.Template.Domain\CleanArch.Template.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>CleanArch.Template.CompositionRoot</AssemblyName>
+    <RootNamespace>CleanArch.Template.CompositionRoot</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CleanArch.Template.Application\CleanArch.Template.Application.csproj" />
+    <ProjectReference Include="..\CleanArch.Template.Infrastructure\CleanArch.Template.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+</Project>
